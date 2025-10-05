@@ -1,0 +1,16 @@
+{
+  "name": "Snake Game",
+  "short_name": "Snake",
+  "description": "A modern Snake game with multiple difficulty levels",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0f0f0",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
